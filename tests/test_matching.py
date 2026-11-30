@@ -101,6 +101,13 @@ class MatchingTests(unittest.TestCase):
 
         self.assertIsNone(match)
 
+    def test_suffix_after_parenthetical_text_is_matched(self) -> None:
+        match = match_legal_suffix("J.R.BUSHELL(BOLTON)LIMITED", country_code="GB")
+
+        self.assertIsNotNone(match)
+        assert match is not None
+        self.assertEqual(match.suffix, "LIMITED")
+
     def test_strip_removes_suffix_and_adjacent_separator_punctuation(self) -> None:
         company_name = "Acme, GmbH; "
 

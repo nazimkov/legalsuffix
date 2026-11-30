@@ -10,7 +10,7 @@ ECAK,China,CN,,,企业,Chinese,zh,qi ye,有限公司,,EXTRA_SUFFIX
 6NSC,China,CN,,,律师执业机构,Chinese,zh,lv shi zhi ye ji gou,律师事务所,,EXTRA_SUFFIX
 3C7U,Norway,NO,,,Stiftelse,Norwegian,no,Stiftelse,STI,,EXTRA_SUFFIX
 8S9H,Norway,NO,,,Gjensidig forsikringsselskap,Norwegian,no,Gjensidig forsikringsselskap,GJENSIDIG,,EXTRA_SUFFIX
-9HLU,Czechia,CZ,,,Společnost s ručením omezeným,Czech,cs,Společnost s ručením omezeným,spol. s r.o.,,EXTRA_SUFFIX
+9HLU,Czechia,CZ,,,Společnost s ručením omezeným,Czech,cs,Společnost s ručením omezeným,spol. s r.o.;s.r.o.,,EXTRA_SUFFIX
 6CQN,Czechia,CZ,,,Akciová společnost,Czech,cs,Akciová společnost,a.s.,,EXTRA_SUFFIX
 SNWJ,Czechia,CZ,,,"Podílový, penzijní fond",Czech,cs,"Podílový, penzijní fond",otevřený podílový fond,,EXTRA_SUFFIX
 NIJH,Austria,AT,,,registrierte Genossenschaft mit beschränkter Haftung,German,de,registrierte Genossenschaft mit beschränkter Haftung,registrierte Genossenschaft mit beschränkter Haftung;eGen,,EXTRA_SUFFIX
@@ -42,11 +42,33 @@ AXSB,Austria,AT,,,,German,de,,Gesellschaft m.b.H.,,EXTRA_SUFFIX
 A97B,Spain,ES,,,Mutualitat de Previsió Social,Catalan,ca,,,,NEW
 8CM0,Germany,DE,,,Partnerschaftsgesellschaft,German,de,,Partnerschaft,,EXTRA_SUFFIX
 GFXN,Denmark,DK,,,Primærkommune,Danish,da,,Kommune,,EXTRA_SUFFIX
-K0RI,Spain,ES,,,Institucion de Inversion Colectiva,Spanish,es,,FICC,,EXTRA_SUFFIX
+K0RI,Spain,ES,,,Institucion de Inversion Colectiva,Spanish,es,,FICC;IICIICIL,,EXTRA_SUFFIX
 7T8N,United Kingdom of Great Britain and Northern Ireland,GB,,,Charitable Incorporated Organisation,English,en,,CIO,,EXTRA_SUFFIX
 ZZOG,Italy,IT,,,Società Tra Professionisti,Italian,it,,S.R.L. STP,,EXTRA_SUFFIX
-135L,Italy,IT,,,Società Costituita In Base A Leggi Di Altro Stato,Italian,it,,GmbH,,EXTRA_SUFFIX
+135L,Italy,IT,,,Società Costituita In Base A Leggi Di Altro Stato,Italian,it,,GmbH;INCORPORATED,,EXTRA_SUFFIX
 2SZI,Italy,IT,,,Ente Sociale,Italian,it,,A.S.D.,,EXTRA_SUFFIX
 PHMS,Italy,IT,,,Cooperativa Sociale,Italian,it,,Società Cooperativa Sociale - ONLUS,,EXTRA_SUFFIX
 ZQ0Q,Norway,NO,,,Eierseksjonssameie,Norwegian,no,,Sameie,,EXTRA_SUFFIX
 F7JY,Denmark,DK,,,Særlig Finansiel virksomhed,Danish,da,,G/S,,EXTRA_SUFFIX
+C42J,France,FR,,,SARL immobilière de gestion,French,fr,,SARL,,EXTRA_SUFFIX
+ZZKE,Poland,PL,,,stowarzyszenie i związki stowarzyszeń,Polish,pl,,STOWARZYSZENIE,,EXTRA_SUFFIX
+8888,Sweden,SE,,,Bostadsrättsförening,Swedish,sv,,Bostadsrättsföreningen,,NEW
+8888,Sweden,SE,,,Dödsbo,Swedish,sv,,,,NEW
+62VJ,United States of America,US,,,National Bank,English,en,,National Association,,EXTRA_SUFFIX
+VPBH,United States of America,US,,,Limited Liability Company,English,en,,A LIMITED LIABILITY COMPANY,,EXTRA_SUFFIX
+2HBR,Germany,DE,,,Gesellschaft mit beschränkter Haftung,German,de,,mbH,,EXTRA_SUFFIX
+1QU8,Spain,ES,,,Sociedad Cooperativa,Spanish,es,,SCCL;SOC.COOP.CATALANA LIMITADA,,EXTRA_SUFFIX
+96XK,Poland,PL,,,fundacja,Polish,pl,,FUNDACJA RODZINNA,,EXTRA_SUFFIX
+1TN0,Sweden,SE,,,Ideell förening (som bedriver näringsverksamhet),Swedish,sv,,FÖRENINGEN,,EXTRA_SUFFIX
+GJL1,Spain,ES,,,Sociedad Comanditaria por Acciones,Spanish,es,,SOCIEDAD EN COMANDITA POR ACCIONES;SCA,,EXTRA_SUFFIX
+VOTI,Finland,FI,,,Kuntayhtymä,Finnish,fi,,Kehittämiskuntayhtymä,,EXTRA_SUFFIX
+8888,Finland,FI,,,Erikoissijoitusrahasto,Finnish,fi,,,,NEW
+36YD,India,IN,,,Unlimited Company,English,en,,(PVT COMPANY WITH UNLIMITED LIABILITY),,EXTRA_SUFFIX
+NDEW,Italy,IT,,,Società Consortile Cooperativa,Italian,it,,SOCIETA' COOPERATIVA CONSORTILE PER AZIONI,,EXTRA_SUFFIX
+8888,Germany,DE,,,Partnerschaftsgesellschaft mit beschränkter Berufshaftung,German,de,,mbB,,NEW
+8888,Italy,IT,,,Società a responsabilità limitata semplificata unipersonale,Italian,it,,,,NEW
+DL9Z,Finland,FI,,,Ulkomainen yhteisö,Finnish,fi,,BV,,EXTRA_SUFFIX
+8888,Norway,NO,,,Andelslag,Norwegian,no,,AL,,NEW
+8888,Spain,ES,,,Entidad urbanística de conservación,Spanish,es,,E.U.C.,,NEW
+QCSO,India,IN,,,Multistate Cooperative Society,English,en,,NIYAMIT,,EXTRA_SUFFIX
+60IF,United Kingdom of Great Britain and Northern Ireland,GB,,,Private Unlimited/No Share Capital,English,en,,CO,,EXTRA_SUFFIX

@@ -9,23 +9,23 @@ SAMPLER = Path(__file__).resolve().parents[1] / "scripts" / "gleif" / "sample-te
 
 
 class GleifSamplingTests(unittest.TestCase):
-    def test_disputed_lei_is_excluded_from_samples(self) -> None:
+    def test_uncertain_lei_is_excluded_from_samples(self) -> None:
         with tempfile.TemporaryDirectory() as temporary_directory:
             root = Path(temporary_directory)
             source = root / "source.csv"
-            disputed = root / "disputed.csv"
+            uncertain = root / "uncertain.csv"
             output = root / "sample.csv"
             with source.open("w", encoding="utf-8", newline="") as stream:
                 writer = csv.writer(stream)
                 writer.writerow(
                     ["LEI", "Entity.LegalName", "Entity.LegalForm.EntityLegalFormCode", "Entity.LegalAddress.Country"]
                 )
-                writer.writerow(["disputed", "Disputed Company", "8888", "DK"])
+                writer.writerow(["uncertain", "Uncertain Company", "8888", "DK"])
                 writer.writerow(["available", "Available Company", "8888", "DK"])
-            with disputed.open("w", encoding="utf-8", newline="") as stream:
+            with uncertain.open("w", encoding="utf-8", newline="") as stream:
                 writer = csv.writer(stream)
-                writer.writerow(["lei", "reason", "evidence"])
-                writer.writerow(["disputed", "unresolved", "review pending"])
+                writer.writerow(["lei", "elf_code", "reason", "evidence"])
+                writer.writerow(["uncertain", "8888", "unresolved", "review pending"])
 
             subprocess.run(
                 [
@@ -40,9 +40,7 @@ class GleifSamplingTests(unittest.TestCase):
                     "--used-cases",
                     str(root / "used"),
                     "--uncertain-cases",
-                    str(root / "uncertain.csv"),
-                    "--disputed-cases",
-                    str(disputed),
+                    str(uncertain),
                 ],
                 check=True,
                 capture_output=True,
