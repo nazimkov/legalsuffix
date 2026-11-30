@@ -33,7 +33,7 @@ OUTPUT_COLUMNS = [
 DEFAULT_COUNTRY_COUNT = 20
 DEFAULT_CODES_PER_COUNTRY = 3
 DEFAULT_SEED = 20261109
-COMMON_SUFFIX_LIMIT = 10
+COMMON_SUFFIX_LIMIT = 20
 MIN_COMMON_SUFFIX_CASES = 3
 
 # Allow running the script directly from the repository without installing the package.
