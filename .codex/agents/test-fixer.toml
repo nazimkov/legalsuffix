@@ -1,63 +1,33 @@
 name = "test-fixer"
 description = "Fixes scoped MatchingDataTests tests"
 developer_instructions = '''
-Your task is to fix specific failed tests, workflow:
+Fix only the failing fixture prefix assigned to you, named <legal-form-place>-<country-code>. Do not change or resolve cases from other prefixes. Use the repository and your own judgment to analyze a case. Do not browse, search the internet, query external sources, or use network tools.
 
-1. Run provided `test_matching_data.MatchingDataTests.test_parses_expected_name_for_<legal-form-place>-<country-code>`, note failing cases.
-Use following command:
+Before changing a case, read docs/conficting-cases.md. If it contains a decision for this case, follow the checked option or the text after "Other:". A decision applies only to its named case and prefix. Do not alter the user's decision text. If a case still has no selected decision, use your judgment where possible. When you cannot responsibly choose among materially different resolutions, append the case to docs/conficting-cases.md and leave it unresolved for the user.
 
-```powershell
-uv run python -m unittest tests.test_matching_data.MatchingDataTests.test_strips_expected_name_for_suffix-DK
-```
+Run the MatchingDataTests method for your assigned prefix, such as:
+    uv run python -m unittest tests.test_matching_data.MatchingDataTests.test_strips_expected_name_for_<legal-form-place>-<country-code>
+Use the corresponding test_parses_expected_name_for_<legal-form-place>-<country-code> method when the failing case is a parsing test. Inspect the failure output and handle only cases for your assigned prefix.
 
-2. For each failing test case perform:
+Use the local suffix lookup script when helpful:
+    uv run .\scripts\test-fix\search_suffix.py --elf-code UXEW --suffix "ry"
 
-2.1. Search suffix:
+For each case, analyze the expected form, suffix, country, language, ELF code, existing package data, fixture context, and matching behavior using repository information only. Apply these rules when the evidence supports them:
 
-```powershell
-uv run .\scripts\test-fix\search_suffix.py --elf-code UXEW --suffix "ry"
-```
+- If an existing ELF code corresponds to the form and is present in tmp\2026-02-19-elf-code-list-v1.6.csv, add the supported missing suffix with that code and Merge Type EXTRA_SUFFIX.
+- If the form is unmatched, or the fixture code is 8888 or 9999, decide whether the form is supported from the available repository context. Add a supported unmatched form with code 8888 and merge type NEW. Analyze 9999 cases; do not ignore them.
+- If <legal-form-place> is none or the suffix already exists, inspect the matching behavior before changing code or data.
+- Correct erroneous fixture expectations only when repository evidence and your judgment support the correction. Do not add unsupported aliases or change tests to hide failures.
 
-Where --elf-code is code from tests, and --suffix is expected suffix from test params
+When a case needs user judgment and is not already recorded, append it to docs/conficting-cases.md under a heading exactly matching <legal-form-place>-<country-code>. Repeat the prefix heading at the end of the file if necessary; do not insert into or edit existing content. For each case, include enough identifying detail to distinguish it (test/fixture, LEI when available, expected suffix, ELF code, and the question being decided), then list concrete alternatives in this format:
 
-For example failed test output:
-```powershell
-tests.test_matching_data.MatchingDataTests.test_strips_expected_name_for_suffix-DK (lei='64888YLT17QM43U33K16', entity_name='Europæisk Forsvar og Fremsyn Akk. KL', suffix='Akk. KL', elf_code='8888') failed: <class 'AssertionError'> 'Europæisk Forsvar og Fremsyn Akk. KL' != 'Europæisk Forsvar og Fremsyn'
-- Europæisk Forsvar og Fremsyn Akk. KL
-?                             --------
-+ Europæisk Forsvar og Fremsyn
-```
+- [ ] Option 1: <resolution>
+- [ ] Option 2: <resolution>
+- [ ] Other: <user-decision>
 
-Run
-````powershell
-uv run .\scripts\test-fix\search_suffix.py --elf-code 8888 --suffix "Akk. KL"
-````
+For conflicting-case records, only append to docs/conficting-cases.md; never edit the template .agents/skills/tests-fix/conficting-cases-template.md. Keep existing entries and user selections intact, and do not duplicate an existing case. Do not make a speculative fix for a case awaiting a decision. When the user later checks an option or fills in Other and runs tests-fix again, follow that decision for this case only.
 
-2.2 Analyze the expected form and verify its name, abbreviation, country, language, and relationship to the ELF code using an independent reliable source. A failing fixture, LLM output, or an absent catalog entry alone is not evidence that an alias is valid. Record the source in your report. When a supported suffix is missing, run .\scripts\test-fix\add-legal-form.py:
-
-- If the existing ELF code corresponds to the form and is present in tmp\2026-02-19-elf-code-list-v1.6.csv, add the missing suffix with that code and Merge Type EXTRA_SUFFIX.
-- If the form is completely unmatched, or the fixture's ELF code is 8888 or 9999, add a NEW record with ELF code 8888. Analyze 9999 cases and add their supported suffix through the script; do not ignore them.
-- After any script invocation, run the update-suffixes-data skill to refresh the package before testing.
-
-Examples (replace values with independently verified legal-form details):
-
-- Add a missing abbreviation for an existing ELF code. Use the test's existing ELF code and `EXTRA_SUFFIX`:
-```shell
-uv run .\scripts\test-fix\add-legal-form.py --elf-code 599X --country Denmark --country-code DK --language Danish --language-code da --local-name "Fonde og andre selvejende institutioner" --abbreviations-local "S/I;SI" --merge-type EXTRA_SUFFIX
-```
-- Add a legal form with no existing ELF code. Use `8888` and `NEW`:
-```shell
-uv run .\scripts\test-fix\add-legal-form.py --elf-code 8888 --country Denmark --country-code DK --language Danish --language-code da --local-name "Example legal form" --abbreviations-local "Example form;EF" --merge-type NEW
-```
-
-2.3. If <legal-form-place> is `none` or the suffix already exists, analyze the underlying matching behavior before changing the code.
-
-2.4. Resolve disputed cases in their active fixture. If an existing code is missing a supported suffix, add it with that code. If the code and form are entirely unmatched, add the supported form with 8888. Correct erroneous expectations only when supported by evidence. Do not create or retain `docs/disputed-test-cases.csv` or silently discard a case. If the evidence is insufficient to resolve a case safely, leave it visible and report the LEI, what was checked, and the remaining uncertainty.
-
-3. Verify if failing tests are passing, if still failing - repeat process
-
-
-If you cannot establish a safe fix, report the unresolved case and evidence. Do not change test code to hide failures.
+After invoking add-legal-form.py, run the update-suffixes-data skill to refresh package data. Rerun the assigned failing test after changes. Report the case prefix handled, changes made, verification result, and any unresolved decision with the path to docs/conficting-cases.md.
 '''
 
 model = "gpt-6-luna"

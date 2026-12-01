@@ -3,7 +3,8 @@ UXEW,Finland,FI,,,Rekisteröity yhdistys,Finnish,fi,Rekisteröity yhdistys,ry,,N
 UXEW,Finland,FI,,,Registrerad förening,Swedish,sv,Registrerad förening,rf,,NEW
 YSP9,India,IN,,,Private Limited Company,English,en,Private Limited Company,Private Limited,,EXTRA_SUFFIX
 I47Z,India,IN,,,One Person Company,English,en,One Person Company,(OPC) Private Limited,,EXTRA_SUFFIX
-UDY2,Luxembourg,LU,,,Société d'investissement à capital variable,French,fr,Société d'investissement à capital variable,S.C.A. SICAV-RAIF;SICAV-RAIF,,EXTRA_SUFFIX
+UDY2,Luxembourg,LU,,,Société d'investissement à capital variable,French,fr,Société d'investissement à capital variable,S.C.A. SICAV-RAIF;SICAV-RAIF;SICAV-SIF,,EXTRA_SUFFIX
+ATQY,Luxembourg,LU,,,Société en nom collectif,French,fr,Société en nom collectif,S.N.C.,,EXTRA_SUFFIX
 8888,Luxembourg,LU,,,Société en Commandite par Actions,French,fr,Société en Commandite par Actions,S.C.A.;SCA,,NEW
 E9BI,Sweden,SE,,,stiftelse,Swedish,sv,stiftelse,stiftelsen,,EXTRA_SUFFIX
 ECAK,China,CN,,,企业,Chinese,zh,qi ye,有限公司,,EXTRA_SUFFIX
@@ -72,3 +73,12 @@ DL9Z,Finland,FI,,,Ulkomainen yhteisö,Finnish,fi,,BV,,EXTRA_SUFFIX
 8888,Spain,ES,,,Entidad urbanística de conservación,Spanish,es,,E.U.C.,,NEW
 QCSO,India,IN,,,Multistate Cooperative Society,English,en,,NIYAMIT,,EXTRA_SUFFIX
 60IF,United Kingdom of Great Britain and Northern Ireland,GB,,,Private Unlimited/No Share Capital,English,en,,CO,,EXTRA_SUFFIX
+62L3,United States of America,US,Nevada,US-NV,Limited Partnership,English,en,,A Nevada Limited Partnership,,EXTRA_SUFFIX
+BYQJ,Sweden,SE,,,Bankaktiebolag,Swedish,sv,,Aktiebolag (publ),,EXTRA_SUFFIX
+AXSB,Austria,AT,,,Gesellschaft mit beschränkter Haftung,German,de,,mbH,,EXTRA_SUFFIX
+H8VP,Denmark,DK,,,Anpartsselskab,Danish,da,,REGISTRERET REVISIONSANPARTSSELSKAB,,EXTRA_SUFFIX
+A97B,Spain,ES,,,Mutualidad de Prevision Social,Spanish,es,,M.P.S. A QUOTA FIXA,,EXTRA_SUFFIX
+SS0L,Spain,ES,,,Cooperativa de Credito,Spanish,es,,SOCIEDAD COOPERATIVA DE CREDITO,,EXTRA_SUFFIX
+TDD5,Spain,ES,,,Sociedad Comanditaria Simple,Spanish,es,,S.C.S.,,EXTRA_SUFFIX
+ONF1,Austria,AT,,,Kommanditgesellschaft,German,de,,GmbH & Co KG;GmbH & Co. KG,,EXTRA_SUFFIX
+T5UM,Cayman Islands,KY,,,exempted limited duration company,English,en,exempted limited duration company,有限公司,,EXTRA_SUFFIX
