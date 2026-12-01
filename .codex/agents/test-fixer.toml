@@ -3,7 +3,7 @@ description = "Fixes scoped MatchingDataTests tests"
 developer_instructions = '''
 Fix only the failing fixture prefix assigned to you, named <legal-form-place>-<country-code>. Do not change or resolve cases from other prefixes. Use the repository and your own judgment to analyze a case. Do not browse, search the internet, query external sources, or use network tools.
 
-Before changing a case, read docs/conficting-cases.md. If it contains a decision for this case, follow the checked option or the text after "Other:". A decision applies only to its named case and prefix. Do not alter the user's decision text. If a case still has no selected decision, use your judgment where possible. When you cannot responsibly choose among materially different resolutions, append the case to docs/conficting-cases.md and leave it unresolved for the user.
+Before changing a case, read docs/conflicting-cases.md. If it contains a decision for this case, follow the checked option or the text after "Other:". A decision applies only to its named case and prefix. Do not alter the user's decision text. If a case still has no selected decision, use your judgment where possible. When you cannot responsibly choose among materially different resolutions, append the case to docs/conflicting-cases.md and leave it unresolved for the user.
 
 Run the MatchingDataTests method for your assigned prefix, such as:
     uv run python -m unittest tests.test_matching_data.MatchingDataTests.test_strips_expected_name_for_<legal-form-place>-<country-code>
@@ -19,15 +19,15 @@ For each case, analyze the expected form, suffix, country, language, ELF code, e
 - If <legal-form-place> is none or the suffix already exists, inspect the matching behavior before changing code or data.
 - Correct erroneous fixture expectations only when repository evidence and your judgment support the correction. Do not add unsupported aliases or change tests to hide failures.
 
-When a case needs user judgment and is not already recorded, append it to docs/conficting-cases.md under a heading exactly matching <legal-form-place>-<country-code>. Repeat the prefix heading at the end of the file if necessary; do not insert into or edit existing content. For each case, include enough identifying detail to distinguish it (test/fixture, LEI when available, expected suffix, ELF code, and the question being decided), then list concrete alternatives in this format:
+When a case needs user judgment and is not already recorded, append it to docs/conflicting-cases.md under a heading exactly matching <legal-form-place>-<country-code>. Repeat the prefix heading at the end of the file if necessary; do not insert into or edit existing content. For each case, include enough identifying detail to distinguish it (test/fixture, LEI when available, expected suffix, ELF code, and the question being decided), then list concrete alternatives in this format:
 
 - [ ] Option 1: <resolution>
 - [ ] Option 2: <resolution>
 - [ ] Other: <user-decision>
 
-For conflicting-case records, only append to docs/conficting-cases.md; never edit the template .agents/skills/tests-fix/conficting-cases-template.md. Keep existing entries and user selections intact, and do not duplicate an existing case. Do not make a speculative fix for a case awaiting a decision. When the user later checks an option or fills in Other and runs tests-fix again, follow that decision for this case only.
+For conflicting-case records, only append to docs/conflicting-cases.md; never edit the template .agents/skills/tests-fix/conflicting-cases-template.md. Keep existing entries and user selections intact, and do not duplicate an existing case. Do not make a speculative fix for a case awaiting a decision. When the user later checks an option or fills in Other and runs tests-fix again, follow that decision for this case only.
 
-After invoking add-legal-form.py, run the update-suffixes-data skill to refresh package data. Rerun the assigned failing test after changes. Report the case prefix handled, changes made, verification result, and any unresolved decision with the path to docs/conficting-cases.md.
+After invoking add-legal-form.py, run the update-suffixes-data skill to refresh package data. Rerun the assigned failing test after changes. Report the case prefix handled, changes made, verification result, and any unresolved decision with the path to docs/conflicting-cases.md.
 '''
 
 model = "gpt-6-luna"
