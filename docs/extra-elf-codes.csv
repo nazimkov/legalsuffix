@@ -10,7 +10,7 @@ E9BI,Sweden,SE,,,stiftelse,Swedish,sv,stiftelse,stiftelsen,,EXTRA_SUFFIX
 ECAK,China,CN,,,企业,Chinese,zh,qi ye,有限公司,,EXTRA_SUFFIX
 6NSC,China,CN,,,律师执业机构,Chinese,zh,lv shi zhi ye ji gou,律师事务所,,EXTRA_SUFFIX
 3C7U,Norway,NO,,,Stiftelse,Norwegian,no,Stiftelse,STI,,EXTRA_SUFFIX
-8S9H,Norway,NO,,,Gjensidig forsikringsselskap,Norwegian,no,Gjensidig forsikringsselskap,GJENSIDIG,,EXTRA_SUFFIX
+8S9H,Norway,NO,,,Gjensidig forsikringsselskap,Norwegian,no,Gjensidig forsikringsselskap,GJENSIDIG;GFS,,EXTRA_SUFFIX
 9HLU,Czechia,CZ,,,Společnost s ručením omezeným,Czech,cs,Společnost s ručením omezeným,spol. s r.o.;s.r.o.,,EXTRA_SUFFIX
 6CQN,Czechia,CZ,,,Akciová společnost,Czech,cs,Akciová společnost,a.s.,,EXTRA_SUFFIX
 SNWJ,Czechia,CZ,,,"Podílový, penzijní fond",Czech,cs,"Podílový, penzijní fond",otevřený podílový fond,,EXTRA_SUFFIX
@@ -38,7 +38,7 @@ BEAY,Sweden,SE,,,,Swedish,sv,,Handelsbolaget,,EXTRA_SUFFIX
 CX05,Sweden,SE,,,,Swedish,sv,,Kommanditbolaget,,EXTRA_SUFFIX
 DM88,Austria,AT,,,,German,de,,EWIV,,EXTRA_SUFFIX
 AXSB,Austria,AT,,,,German,de,,Gesellschaft m.b.H.,,EXTRA_SUFFIX
-2YZO,Germany,DE,,,,German,de,,PartGmbB;Partnerschaft mbB,,EXTRA_SUFFIX
+2YZO,Germany,DE,,,,German,de,,PartGmbB;Partnerschaft mbB;Partnerschaft mit beschränkter Berufshaftung,,EXTRA_SUFFIX
 7J3S,Germany,DE,,,,German,de,,w. V.,,EXTRA_SUFFIX
 A97B,Spain,ES,,,Mutualitat de Previsió Social,Catalan,ca,,,,NEW
 8CM0,Germany,DE,,,Partnerschaftsgesellschaft,German,de,,Partnerschaft,,EXTRA_SUFFIX
@@ -60,6 +60,9 @@ VPBH,United States of America,US,,,Limited Liability Company,English,en,,A LIMIT
 2HBR,Germany,DE,,,Gesellschaft mit beschränkter Haftung,German,de,,mbH,,EXTRA_SUFFIX
 1QU8,Spain,ES,,,Sociedad Cooperativa,Spanish,es,,SCCL;SOC.COOP.CATALANA LIMITADA,,EXTRA_SUFFIX
 96XK,Poland,PL,,,fundacja,Polish,pl,,FUNDACJA RODZINNA,,EXTRA_SUFFIX
+96XK,Poland,PL,,,fundacja,Polish,pl,,FUNDACJA RODZINNA W ORGANIZACJI,,EXTRA_SUFFIX
+BSJT,Poland,PL,,,spółka komandytowa,Polish,pl,,sp. z o.o. sp. k.,,EXTRA_SUFFIX
+8888,Poland,PL,,,Fundusz Inwestycyjny Zamknięty,Polish,pl,,,,NEW
 1TN0,Sweden,SE,,,Ideell förening (som bedriver näringsverksamhet),Swedish,sv,,FÖRENINGEN,,EXTRA_SUFFIX
 GJL1,Spain,ES,,,Sociedad Comanditaria por Acciones,Spanish,es,,SOCIEDAD EN COMANDITA POR ACCIONES;SCA,,EXTRA_SUFFIX
 VOTI,Finland,FI,,,Kuntayhtymä,Finnish,fi,,Kehittämiskuntayhtymä,,EXTRA_SUFFIX
@@ -82,3 +85,11 @@ SS0L,Spain,ES,,,Cooperativa de Credito,Spanish,es,,SOCIEDAD COOPERATIVA DE CREDI
 TDD5,Spain,ES,,,Sociedad Comanditaria Simple,Spanish,es,,S.C.S.,,EXTRA_SUFFIX
 ONF1,Austria,AT,,,Kommanditgesellschaft,German,de,,GmbH & Co KG;GmbH & Co. KG,,EXTRA_SUFFIX
 T5UM,Cayman Islands,KY,,,exempted limited duration company,English,en,exempted limited duration company,有限公司,,EXTRA_SUFFIX
+V0TJ,Finland,FI,,,Asunto-osakeyhtiö,Finnish,fi,,Asunto Oy,,EXTRA_SUFFIX
+8888,Denmark,DK,,,Brugsforening,Danish,da,,BRUGSFORENING,,NEW
+A97B,Spain,ES,,,,Spanish,es,,MUTUA DE PREVISION SOCIAL,,EXTRA_SUFFIX
+8888,France,FR,,,Entreprise unipersonnelle à responsabilité limitée,French,fr,,EURL,,NEW
+8888,United Kingdom of Great Britain and Northern Ireland,GB,,,Scottish Partnership,English,en,,S.P.,,NEW
+8888,Cayman Islands,KY,,,Incorporated,English,en,,Incorporated,,NEW
+8888,Luxembourg,LU,,,SICAV-FIS,French,fr,,SICAV-FIS,,NEW
+8888,Norway,NO,,,Almenning,Norwegian,no,,ALMENNING,,NEW
