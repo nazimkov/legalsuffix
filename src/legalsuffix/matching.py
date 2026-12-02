@@ -123,6 +123,7 @@ def _find_suffix(
         if (
             previous.isspace()
             or previous in ",;:-"
+            or previous == "."
             or previous == ")"
             or (not previous.isascii() and _is_wide_character(previous) and _is_wide_character(current))
         ):
@@ -277,7 +278,10 @@ def strip_legal_suffix(
     match = _find_suffix(name, country_code, language_code)
     if match is None:
         return name
-    prefix = name[: match.start_pos].rstrip(" ,;:-")
+    prefix = name[: match.start_pos]
+    if prefix.endswith("."):
+        prefix = prefix[:-1]
+    prefix = prefix.rstrip(" ,;:-")
     suffix_tail = name[match.end_pos :]
     if not suffix_tail.strip(" ,;:-."):
         suffix_tail = ""
@@ -312,7 +316,10 @@ def parse_company_name(
     match = _find_suffix(name, country_code, language_code)
     if match is None:
         return ParsedCompanyName(name=name, suffix=None)
-    prefix = name[: match.start_pos].rstrip(" ,;:-")
+    prefix = name[: match.start_pos]
+    if prefix.endswith("."):
+        prefix = prefix[:-1]
+    prefix = prefix.rstrip(" ,;:-")
     suffix_tail = name[match.end_pos :]
     if not suffix_tail.strip(" ,;:-."):
         suffix_tail = ""
