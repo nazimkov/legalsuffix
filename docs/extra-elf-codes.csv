@@ -47,7 +47,7 @@ K0RI,Spain,ES,,,Institucion de Inversion Colectiva,Spanish,es,,FICC;IICIICIL,,EX
 7T8N,United Kingdom of Great Britain and Northern Ireland,GB,,,Charitable Incorporated Organisation,English,en,,CIO,,EXTRA_SUFFIX
 ZZOG,Italy,IT,,,Società Tra Professionisti,Italian,it,,S.R.L. STP,,EXTRA_SUFFIX
 135L,Italy,IT,,,Società Costituita In Base A Leggi Di Altro Stato,Italian,it,,GmbH;INCORPORATED,,EXTRA_SUFFIX
-2SZI,Italy,IT,,,Ente Sociale,Italian,it,,A.S.D.,,EXTRA_SUFFIX
+2SZI,Italy,IT,,,Ente Sociale,Italian,it,,A.S.D.;Impresa Sociale,,EXTRA_SUFFIX
 PHMS,Italy,IT,,,Cooperativa Sociale,Italian,it,,Società Cooperativa Sociale - ONLUS,,EXTRA_SUFFIX
 ZQ0Q,Norway,NO,,,Eierseksjonssameie,Norwegian,no,,Sameie,,EXTRA_SUFFIX
 F7JY,Denmark,DK,,,Særlig Finansiel virksomhed,Danish,da,,G/S,,EXTRA_SUFFIX
@@ -103,3 +103,6 @@ LZZD,Italy,IT,,,,Italian,it,,"SOCIETA' CONSORTILE PER AZIONI, A SCOPO MUTUALISTI
 DLS4,Italy,IT,,,,Italian,it,,S.A.P.A.,,EXTRA_SUFFIX
 V5OS,Luxembourg,LU,,,,French,fr,,s.c.,,EXTRA_SUFFIX
 BYQJ,Sweden,SE,,,,Swedish,sv,,AB (publ),,EXTRA_SUFFIX
+K09E,Finland,FI,,,,Finnish,fi,,Toiminimi,,EXTRA_SUFFIX
+8888,Australia,AU,,,(Quoted Managed Fund),English,en,,,,NEW
+NBCI,India,IN,,,Banking Company - Others,English,en,,NIYAMITA,,EXTRA_SUFFIX
