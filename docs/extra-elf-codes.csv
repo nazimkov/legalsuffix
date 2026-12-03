@@ -46,7 +46,7 @@ GFXN,Denmark,DK,,,Primærkommune,Danish,da,,Kommune,,EXTRA_SUFFIX
 K0RI,Spain,ES,,,Institucion de Inversion Colectiva,Spanish,es,,FICC;IICIICIL,,EXTRA_SUFFIX
 7T8N,United Kingdom of Great Britain and Northern Ireland,GB,,,Charitable Incorporated Organisation,English,en,,CIO,,EXTRA_SUFFIX
 ZZOG,Italy,IT,,,Società Tra Professionisti,Italian,it,,S.R.L. STP,,EXTRA_SUFFIX
-135L,Italy,IT,,,Società Costituita In Base A Leggi Di Altro Stato,Italian,it,,GmbH;INCORPORATED,,EXTRA_SUFFIX
+135L,Italy,IT,,,Società Costituita In Base A Leggi Di Altro Stato,Italian,it,,GmbH;INCORPORATED;S.A.,,EXTRA_SUFFIX
 2SZI,Italy,IT,,,Ente Sociale,Italian,it,,A.S.D.;Impresa Sociale,,EXTRA_SUFFIX
 PHMS,Italy,IT,,,Cooperativa Sociale,Italian,it,,Società Cooperativa Sociale - ONLUS,,EXTRA_SUFFIX
 ZQ0Q,Norway,NO,,,Eierseksjonssameie,Norwegian,no,,Sameie,,EXTRA_SUFFIX
@@ -106,3 +106,7 @@ BYQJ,Sweden,SE,,,,Swedish,sv,,AB (publ),,EXTRA_SUFFIX
 K09E,Finland,FI,,,,Finnish,fi,,Toiminimi,,EXTRA_SUFFIX
 8888,Australia,AU,,,(Quoted Managed Fund),English,en,,,,NEW
 NBCI,India,IN,,,Banking Company - Others,English,en,,NIYAMITA,,EXTRA_SUFFIX
+KWI4,France,FR,,,SCP de masseurs-kinésithérapeutes,French,fr,,SCP,,EXTRA_SUFFIX
+L2NN,Canada,CA,,,Joint Ventures,English,en,,Joint Venture,,EXTRA_SUFFIX
+B5TO,Italy,IT,,,,Italian,it,,SOCIETA' A RESPONSABILITA' LIMITATA IN LIQUIDAZIONE,,EXTRA_SUFFIX
+EUT4,Luxembourg,LU,,,Société à responsabilité limitée simplifiée,French,fr,,Sàrl-S,,EXTRA_SUFFIX
