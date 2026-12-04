@@ -1,4 +1,4 @@
-"""Add a missing legal-form record to docs/extra-elf-codes.csv."""
+"""Add a missing legal-form record to data/extra-elf-codes.csv."""
 
 from __future__ import annotations
 
@@ -7,7 +7,7 @@ import csv
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
-OUTPUT = PROJECT_ROOT / "docs" / "extra-elf-codes.csv"
+OUTPUT = PROJECT_ROOT / "data" / "extra-elf-codes.csv"
 ELF_LIST = PROJECT_ROOT / "tmp" / "2026-02-19-elf-code-list-v1.6.csv"
 FIELDS = (
     "ELF Code",
@@ -37,7 +37,7 @@ TEXT_FIELDS = (
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Idempotently add or update one legal-form record in docs/extra-elf-codes.csv."
+        description="Idempotently add or update one legal-form record in data/extra-elf-codes.csv."
     )
     parser.add_argument("--elf-code", required=True, help="ELF code from the failing test case")
     parser.add_argument("--country", required=True, help="Country of formation")
@@ -58,7 +58,7 @@ def parse_args() -> argparse.Namespace:
         help="Override automatic type: existing ordinary ELF code uses EXTRA_SUFFIX; absent/8888/9999 uses NEW",
     )
     parser.add_argument(
-        "--output", type=Path, default=OUTPUT, help="Output CSV path (defaults to docs/extra-elf-codes.csv)"
+        "--output", type=Path, default=OUTPUT, help="Output CSV path (defaults to data/extra-elf-codes.csv)"
     )
     args = parser.parse_args()
     if not any(

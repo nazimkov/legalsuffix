@@ -7,7 +7,7 @@ description: Maintain the ELF code list and refresh the package suffix data when
 
 Use this skill when changing the ELF source list or refreshing its packaged copy. The local source is `tmp/2026-02-19-elf-code-list-v1.6.csv`; the package data is `src/legalsuffix/data/suffixes.csv`.
 
-See `docs/extra-elf-codes.csv` for curated additions. `EXTRA_SUFFIX` merges abbreviations into an official record identified by ELF code, country, and language. `NEW` appends a complete record, including one absent from the official list; use `8888` for a new form without a specific ELF code.
+See `data/extra-elf-codes.csv` for curated additions. `EXTRA_SUFFIX` merges abbreviations into an official record identified by ELF code, country, and language. `NEW` appends a complete record, including one absent from the official list; use `8888` for a new form without a specific ELF code.
 
 ## Update the source list
 

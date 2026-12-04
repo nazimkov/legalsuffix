@@ -20,7 +20,7 @@ sys.path.insert(0, str(ROOT))
 DEFAULT_INPUT = ROOT / "tmp" / "test-data" / "sampled-test-cases.csv"
 DEFAULT_OUTPUT_ROOT = ROOT / "tmp" / "test-data" / "extracted-llm"
 DEFAULT_TEST_CASES_ROOT = ROOT / "tests" / "data"
-DEFAULT_UNCERTAIN_CASES = ROOT / "tmp" / "test-data" / "uncertain-cases.csv"
+DEFAULT_UNCERTAIN_CASES = ROOT / "data" / "uncertain-cases.csv"
 CASE_COLUMNS = ["country_code", "language_code", "elf_code", "entity_name", "clean_entity", "suffix", "lei"]
 EXTRA_COLUMNS = ["jev_overall_decision", "jev_overall_confidence", "jev_validation"]
 MIN_CONFIDENCE = 0.9

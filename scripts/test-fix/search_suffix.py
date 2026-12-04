@@ -8,7 +8,7 @@ from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_SOURCES = (
-    PROJECT_ROOT / "docs" / "extra-elf-codes.csv",
+    PROJECT_ROOT / "data" / "extra-elf-codes.csv",
     PROJECT_ROOT / "tmp" / "2026-02-19-elf-code-list-v1.6.csv",
 )
 NAME_COLUMNS = (

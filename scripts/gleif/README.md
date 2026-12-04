@@ -16,7 +16,7 @@ Reads a GLEIF CSV and writes LEI, entity name, legal form code, and country for 
 uv run python scripts/gleif/sample-test-cases.py tmp/legal-forms.csv tmp/test-data/sampled-test-cases.csv --countries 20 --codes-per-country 3 --seed 42
 ```
 
-Selects a reproducible sample from common country and ELF-code combinations, prioritizing codes with fewer existing cases in `tests/data/` and the uncertain-cases file. It skips LEIs already in those locations, and filters the 20 most frequent normalized suffixes in `tests/data/` that have at least three confirmed cases. Defaults to 20 countries and 3 codes per country; the input and output paths also have defaults.
+Selects a reproducible sample from common country and ELF-code combinations, prioritizing codes with fewer existing cases in `tests/data/` and `data/uncertain-cases.csv`. It skips LEIs already in those locations, and filters the 20 most frequent normalized suffixes in `tests/data/` that have at least three confirmed cases. Defaults to 20 countries and 3 codes per country; the input and output paths also have defaults.
 
 Resolve disputed cases in their fixtures using the `tests-fix` workflow.
 
@@ -42,4 +42,4 @@ Combines a run's JSON batches into review and final CSV files. By default it use
 uv run python -m scripts.gleif.combine-llm tmp/test-data/extracted-llm/20261123-120000-000000
 ```
 
-It also updates categorized CSVs in `tests/data/` and records uncertain results in `tmp/test-data/uncertain-cases.csv`. Use `--input`, `--test-cases-root`, or `--uncertain-cases` to change those paths.
+It also updates categorized CSVs in `tests/data/` and records uncertain results in `data/uncertain-cases.csv`. Use `--input`, `--test-cases-root`, or `--uncertain-cases` to change those paths.

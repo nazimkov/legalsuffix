@@ -19,7 +19,7 @@ REMOVED_COLUMNS = {
 }
 EXCLUDED_ELF_CODES = {"8888", "9999"}
 ELF_CODE_COLUMN = "ELF Code"
-EXTRA_CSV = ROOT / "docs" / "extra-elf-codes.csv"
+EXTRA_CSV = ROOT / "data" / "extra-elf-codes.csv"
 MERGE_TYPE_COLUMN = "Merge Type"
 NEW_RECORD = "NEW"
 EXTRA_SUFFIX = "EXTRA_SUFFIX"
