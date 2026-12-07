@@ -103,10 +103,14 @@ LZZD,Italy,IT,,,,Italian,it,,"SOCIETA' CONSORTILE PER AZIONI, A SCOPO MUTUALISTI
 DLS4,Italy,IT,,,,Italian,it,,S.A.P.A.,,EXTRA_SUFFIX
 V5OS,Luxembourg,LU,,,,French,fr,,s.c.,,EXTRA_SUFFIX
 BYQJ,Sweden,SE,,,,Swedish,sv,,AB (publ),,EXTRA_SUFFIX
-K09E,Finland,FI,,,,Finnish,fi,,Toiminimi,,EXTRA_SUFFIX
+K09E,Finland,FI,,,,Finnish,fi,,Toiminimi;Tmi,,EXTRA_SUFFIX
 8888,Australia,AU,,,(Quoted Managed Fund),English,en,,,,NEW
 NBCI,India,IN,,,Banking Company - Others,English,en,,NIYAMITA,,EXTRA_SUFFIX
 KWI4,France,FR,,,SCP de masseurs-kinésithérapeutes,French,fr,,SCP,,EXTRA_SUFFIX
 L2NN,Canada,CA,,,Joint Ventures,English,en,,Joint Venture,,EXTRA_SUFFIX
 B5TO,Italy,IT,,,,Italian,it,,SOCIETA' A RESPONSABILITA' LIMITATA IN LIQUIDAZIONE,,EXTRA_SUFFIX
 EUT4,Luxembourg,LU,,,Société à responsabilité limitée simplifiée,French,fr,,Sàrl-S,,EXTRA_SUFFIX
+ZZOG,Italy,IT,,,,Italian,it,,STUDIO COMM.LE ASSOCIATO,,EXTRA_SUFFIX
+R85P,Belgium,BE,,,,German,de,,NV/SA,,EXTRA_SUFFIX
+40DB,Germany,DE,,,,German,de,,UG (haftungsbeschränkt) & Co. OHG,,EXTRA_SUFFIX
+SS0L,Spain,ES,,,,Spanish,es,,SOCIEDAD COOPERATIVA ANDALUZA DE CREDITO,,EXTRA_SUFFIX
