@@ -108,7 +108,7 @@ K09E,Finland,FI,,,,Finnish,fi,,Toiminimi;Tmi,,EXTRA_SUFFIX
 NBCI,India,IN,,,Banking Company - Others,English,en,,NIYAMITA,,EXTRA_SUFFIX
 KWI4,France,FR,,,SCP de masseurs-kinésithérapeutes,French,fr,,SCP,,EXTRA_SUFFIX
 L2NN,Canada,CA,,,Joint Ventures,English,en,,Joint Venture,,EXTRA_SUFFIX
-B5TO,Italy,IT,,,,Italian,it,,SOCIETA' A RESPONSABILITA' LIMITATA IN LIQUIDAZIONE,,EXTRA_SUFFIX
+B5TO,Italy,IT,,,,Italian,it,,SOCIETA' A RESPONSABILITA' LIMITATA IN LIQUIDAZIONE;S.R.L. IN LIQUIDAZIONE,,EXTRA_SUFFIX
 EUT4,Luxembourg,LU,,,Société à responsabilité limitée simplifiée,French,fr,,Sàrl-S,,EXTRA_SUFFIX
 ZZOG,Italy,IT,,,,Italian,it,,STUDIO COMM.LE ASSOCIATO;S.A.S. SOCIETA' TRA AVVOCATI,,EXTRA_SUFFIX
 R85P,Belgium,BE,,,,German,de,,NV/SA,,EXTRA_SUFFIX
@@ -123,3 +123,7 @@ STX7,United Kingdom of Great Britain and Northern Ireland,GB,Scotland,GB-SCT,Sco
 BJ65,Norway,NO,,,,Norwegian,no,,PK,,EXTRA_SUFFIX
 E9OX,Austria,AT,,,,German,de,,Fonds,,EXTRA_SUFFIX
 1TON,Italy,IT,,,,Italian,it,,Associazione Riconosciuta,,EXTRA_SUFFIX
+BCSV,Austria,AT,,,,German,de,,FlexCo,,EXTRA_SUFFIX
+13AV,Germany,DE,,,,German,de,,VaG,,EXTRA_SUFFIX
+SGST,Germany,DE,,,,German,de,,gSE,,EXTRA_SUFFIX
+T0YJ,Germany,DE,,,,German,de,,GmbH & Co. Kommanditgesellschaft auf Aktien,,EXTRA_SUFFIX
