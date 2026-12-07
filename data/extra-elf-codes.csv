@@ -48,7 +48,7 @@ K0RI,Spain,ES,,,Institucion de Inversion Colectiva,Spanish,es,,FICC;IICIICIL,,EX
 ZZOG,Italy,IT,,,Società Tra Professionisti,Italian,it,,S.R.L. STP,,EXTRA_SUFFIX
 135L,Italy,IT,,,Società Costituita In Base A Leggi Di Altro Stato,Italian,it,,GmbH;INCORPORATED;S.A.,,EXTRA_SUFFIX
 2SZI,Italy,IT,,,Ente Sociale,Italian,it,,A.S.D.;Impresa Sociale,,EXTRA_SUFFIX
-PHMS,Italy,IT,,,Cooperativa Sociale,Italian,it,,Società Cooperativa Sociale - ONLUS,,EXTRA_SUFFIX
+PHMS,Italy,IT,,,Cooperativa Sociale,Italian,it,,Società Cooperativa Sociale - ONLUS;COOPERATIVA SOCIALE A RESPONSABILITA' LIMITATA,,EXTRA_SUFFIX
 ZQ0Q,Norway,NO,,,Eierseksjonssameie,Norwegian,no,,Sameie,,EXTRA_SUFFIX
 F7JY,Denmark,DK,,,Særlig Finansiel virksomhed,Danish,da,,G/S,,EXTRA_SUFFIX
 C42J,France,FR,,,SARL immobilière de gestion,French,fr,,SARL,,EXTRA_SUFFIX
@@ -61,7 +61,7 @@ VPBH,United States of America,US,,,Limited Liability Company,English,en,,A LIMIT
 1QU8,Spain,ES,,,Sociedad Cooperativa,Spanish,es,,SCCL;SOC.COOP.CATALANA LIMITADA,,EXTRA_SUFFIX
 96XK,Poland,PL,,,fundacja,Polish,pl,,FUNDACJA RODZINNA,,EXTRA_SUFFIX
 96XK,Poland,PL,,,fundacja,Polish,pl,,FUNDACJA RODZINNA W ORGANIZACJI,,EXTRA_SUFFIX
-BSJT,Poland,PL,,,spółka komandytowa,Polish,pl,,sp. z o.o. sp. k.,,EXTRA_SUFFIX
+BSJT,Poland,PL,,,spółka komandytowa,Polish,pl,,sp. z o.o. sp. k.;spółka z ograniczoną odpowiedzialnością spółka komandytowa,,EXTRA_SUFFIX
 8888,Poland,PL,,,Fundusz Inwestycyjny Zamknięty,Polish,pl,,,,NEW
 1TN0,Sweden,SE,,,Ideell förening (som bedriver näringsverksamhet),Swedish,sv,,FÖRENINGEN,,EXTRA_SUFFIX
 GJL1,Spain,ES,,,Sociedad Comanditaria por Acciones,Spanish,es,,SOCIEDAD EN COMANDITA POR ACCIONES;SCA,,EXTRA_SUFFIX
@@ -105,7 +105,7 @@ V5OS,Luxembourg,LU,,,,French,fr,,s.c.,,EXTRA_SUFFIX
 BYQJ,Sweden,SE,,,,Swedish,sv,,AB (publ),,EXTRA_SUFFIX
 K09E,Finland,FI,,,,Finnish,fi,,Toiminimi;Tmi,,EXTRA_SUFFIX
 8888,Australia,AU,,,(Quoted Managed Fund),English,en,,,,NEW
-NBCI,India,IN,,,Banking Company - Others,English,en,,NIYAMITA,,EXTRA_SUFFIX
+NBCI,India,IN,,,Banking Company - Others,English,en,,NIYAMITA,MARYADIT,EXTRA_SUFFIX
 KWI4,France,FR,,,SCP de masseurs-kinésithérapeutes,French,fr,,SCP,,EXTRA_SUFFIX
 L2NN,Canada,CA,,,Joint Ventures,English,en,,Joint Venture,,EXTRA_SUFFIX
 B5TO,Italy,IT,,,,Italian,it,,SOCIETA' A RESPONSABILITA' LIMITATA IN LIQUIDAZIONE;S.R.L. IN LIQUIDAZIONE,,EXTRA_SUFFIX
@@ -127,3 +127,11 @@ BCSV,Austria,AT,,,,German,de,,FlexCo,,EXTRA_SUFFIX
 13AV,Germany,DE,,,,German,de,,VaG,,EXTRA_SUFFIX
 SGST,Germany,DE,,,,German,de,,gSE,,EXTRA_SUFFIX
 T0YJ,Germany,DE,,,,German,de,,GmbH & Co. Kommanditgesellschaft auf Aktien,,EXTRA_SUFFIX
+8888,Denmark,DK,,,Andelsboligforeningen,Danish,da,,,,NEW
+CAQ1,Austria,AT,,,,German,de,,VVaG,,EXTRA_SUFFIX
+BC38,Australia,AU,,,,English,en,,Incorporated,,EXTRA_SUFFIX
+SQKS,Germany,DE,,,,German,de,,Verein mit Körperschaftsrechten,,EXTRA_SUFFIX
+CUIH,Spain,ES,,,,Spanish,es,,Mutua de Seguros,,EXTRA_SUFFIX
+PPMX,Finland,FI,,,Avoin yhtiö,Finnish,fi,,Ay,,EXTRA_SUFFIX
+2UAX,Sweden,SE,,,,Swedish,sv,,FÖRSAMLING,,EXTRA_SUFFIX
+C61P,Sweden,SE,,,,Swedish,sv,,utan personlig ansvarighet,,EXTRA_SUFFIX
