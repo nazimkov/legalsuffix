@@ -1,5 +1,5 @@
 ﻿ELF Code,Country of formation,Country Code (ISO 3166-1),Jurisdiction of formation,Country sub-division code (ISO 3166-2),Entity Legal Form name Local name,Language,Language Code (ISO 639-1),Entity Legal Form name Transliterated name (per ISO 01-140-10),Abbreviations Local language,Abbreviations transliterated,Merge Type
-UXEW,Finland,FI,,,Rekisteröity yhdistys,Finnish,fi,Rekisteröity yhdistys,ry,,NEW
+UXEW,Finland,FI,,,Rekisteröity yhdistys,Finnish,fi,Rekisteröity yhdistys,ry;r.p.,,NEW
 UXEW,Finland,FI,,,Registrerad förening,Swedish,sv,Registrerad förening,rf,,NEW
 YSP9,India,IN,,,Private Limited Company,English,en,Private Limited Company,Private Limited,,EXTRA_SUFFIX
 I47Z,India,IN,,,One Person Company,English,en,One Person Company,(OPC) Private Limited,,EXTRA_SUFFIX
@@ -87,7 +87,7 @@ ONF1,Austria,AT,,,Kommanditgesellschaft,German,de,,GmbH & Co KG;GmbH & Co. KG,,E
 T5UM,Cayman Islands,KY,,,exempted limited duration company,English,en,exempted limited duration company,有限公司,,EXTRA_SUFFIX
 V0TJ,Finland,FI,,,Asunto-osakeyhtiö,Finnish,fi,,Asunto Oy,,EXTRA_SUFFIX
 8888,Denmark,DK,,,Brugsforening,Danish,da,,BRUGSFORENING,,NEW
-A97B,Spain,ES,,,,Spanish,es,,MUTUA DE PREVISION SOCIAL,,EXTRA_SUFFIX
+A97B,Spain,ES,,,,Spanish,es,,MUTUA DE PREVISION SOCIAL;MUTUALIDAD DE PREVISION SOCIAL A PRIMA FIXA,,EXTRA_SUFFIX
 8888,France,FR,,,Entreprise unipersonnelle à responsabilité limitée,French,fr,,EURL,,NEW
 8888,United Kingdom of Great Britain and Northern Ireland,GB,,,Scottish Partnership,English,en,,S.P.,,NEW
 8888,Cayman Islands,KY,,,Incorporated,English,en,,Incorporated,,NEW
@@ -110,7 +110,7 @@ KWI4,France,FR,,,SCP de masseurs-kinésithérapeutes,French,fr,,SCP,,EXTRA_SUFFI
 L2NN,Canada,CA,,,Joint Ventures,English,en,,Joint Venture,,EXTRA_SUFFIX
 B5TO,Italy,IT,,,,Italian,it,,SOCIETA' A RESPONSABILITA' LIMITATA IN LIQUIDAZIONE,,EXTRA_SUFFIX
 EUT4,Luxembourg,LU,,,Société à responsabilité limitée simplifiée,French,fr,,Sàrl-S,,EXTRA_SUFFIX
-ZZOG,Italy,IT,,,,Italian,it,,STUDIO COMM.LE ASSOCIATO,,EXTRA_SUFFIX
+ZZOG,Italy,IT,,,,Italian,it,,STUDIO COMM.LE ASSOCIATO;S.A.S. SOCIETA' TRA AVVOCATI,,EXTRA_SUFFIX
 R85P,Belgium,BE,,,,German,de,,NV/SA,,EXTRA_SUFFIX
 40DB,Germany,DE,,,,German,de,,UG (haftungsbeschränkt) & Co. OHG,,EXTRA_SUFFIX
 SS0L,Spain,ES,,,,Spanish,es,,SOCIEDAD COOPERATIVA ANDALUZA DE CREDITO,,EXTRA_SUFFIX
@@ -118,3 +118,8 @@ B3RX,Canada,CA,,,,English,en,,LTEE/LTD.,,EXTRA_SUFFIX
 SKGX,Finland,FI,,,,Swedish,sv,,Delägarlag,,EXTRA_SUFFIX
 U8KA,Luxembourg,LU,,,Special Limited Partnership,English,en,,SLP,,NEW
 KM66,Poland,PL,,,,Polish,pl,,Państwowy Instytut Badawczy,,EXTRA_SUFFIX
+STX7,United Kingdom of Great Britain and Northern Ireland,GB,Scotland,GB-SCT,Scottish Charitable Incorporated Organisation,English,en,,SCIO,,EXTRA_SUFFIX
+5GGB,Luxembourg,LU,,,,French,fr,,"S.A., S.P.F.;S.A. S.P.F.",,EXTRA_SUFFIX
+BJ65,Norway,NO,,,,Norwegian,no,,PK,,EXTRA_SUFFIX
+E9OX,Austria,AT,,,,German,de,,Fonds,,EXTRA_SUFFIX
+1TON,Italy,IT,,,,Italian,it,,Associazione Riconosciuta,,EXTRA_SUFFIX
