@@ -94,8 +94,8 @@ A97B,Spain,ES,,,,Spanish,es,,MUTUA DE PREVISION SOCIAL,,EXTRA_SUFFIX
 8888,Luxembourg,LU,,,SICAV-FIS,French,fr,,SICAV-FIS,,NEW
 8888,Norway,NO,,,Almenning,Norwegian,no,,ALMENNING,,NEW
 CAQ1,Austria,AT,,,Versicherungsverein auf Gegenseitigkeit,German,de,,V.a.G.,,EXTRA_SUFFIX
-PIOI,Denmark,DK,,,,Danish,da,,FONDEN,,EXTRA_SUFFIX
-F7JY,Denmark,DK,,,,Danish,da,,GENSIDIGT FORSIKRINGSSELSKAB,,EXTRA_SUFFIX
+PIOI,Denmark,DK,,,,Danish,da,,FONDEN;ERF.,,EXTRA_SUFFIX
+F7JY,Denmark,DK,,,,Danish,da,,GENSIDIGT FORSIKRINGSSELSKAB;G/F,,EXTRA_SUFFIX
 8AXV,Italy,IT,,,,Italian,it,,SOCIETA' COOPERATIVA CONSORTILE IN LIQUIDAZIONE,,EXTRA_SUFFIX
 75WC,Italy,IT,,,,Italian,it,,ONLUS,,EXTRA_SUFFIX
 PHMS,Italy,IT,,,,Italian,it,,SOCIETA COOPERATIVA SOCIALE,,EXTRA_SUFFIX
@@ -114,3 +114,7 @@ ZZOG,Italy,IT,,,,Italian,it,,STUDIO COMM.LE ASSOCIATO,,EXTRA_SUFFIX
 R85P,Belgium,BE,,,,German,de,,NV/SA,,EXTRA_SUFFIX
 40DB,Germany,DE,,,,German,de,,UG (haftungsbeschränkt) & Co. OHG,,EXTRA_SUFFIX
 SS0L,Spain,ES,,,,Spanish,es,,SOCIEDAD COOPERATIVA ANDALUZA DE CREDITO,,EXTRA_SUFFIX
+B3RX,Canada,CA,,,,English,en,,LTEE/LTD.,,EXTRA_SUFFIX
+SKGX,Finland,FI,,,,Swedish,sv,,Delägarlag,,EXTRA_SUFFIX
+U8KA,Luxembourg,LU,,,Special Limited Partnership,English,en,,SLP,,NEW
+KM66,Poland,PL,,,,Polish,pl,,Państwowy Instytut Badawczy,,EXTRA_SUFFIX

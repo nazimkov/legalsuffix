@@ -15,10 +15,16 @@ def _find_suffix(
     language_code = validate_language_code(language_code)
     suffixes = load_suffixes(country_code=country_code, language_code=language_code)
 
+    first_start = len(name) - len(name.lstrip())
     # Ignore whitespace and trailing separator punctuation when locating the
     # suffix. A terminal period can be part of the suffix (for example Inc.),
     # but a period before a trailing comma or semicolon is punctuation.
     end_pos = len(name)
+    # Keep paired wrapping quotes outside the suffix match. This lets the
+    # cleaned name preserve both quotes when a registry encloses the full
+    # legal name in quotation marks.
+    if end_pos > first_start and name[first_start] == name[end_pos - 1] == '"':
+        end_pos -= 1
     while end_pos and name[end_pos - 1].isspace():
         end_pos -= 1
     had_trailing_separator = False
@@ -33,7 +39,6 @@ def _find_suffix(
     if end_pos == 0:
         return None
 
-    first_start = len(name) - len(name.lstrip())
     segment = name[first_start:end_pos]
     # For ASCII words separated by spaces, suffix_key's normalization can be
     # streamed one word at a time. Other input uses the full normalization
