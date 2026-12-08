@@ -10,7 +10,7 @@ E9BI,Sweden,SE,,,stiftelse,Swedish,sv,stiftelse,stiftelsen,,EXTRA_SUFFIX
 ECAK,China,CN,,,企业,Chinese,zh,qi ye,有限公司,,EXTRA_SUFFIX
 6NSC,China,CN,,,律师执业机构,Chinese,zh,lv shi zhi ye ji gou,律师事务所,,EXTRA_SUFFIX
 3C7U,Norway,NO,,,Stiftelse,Norwegian,no,Stiftelse,STI,,EXTRA_SUFFIX
-8S9H,Norway,NO,,,Gjensidig forsikringsselskap,Norwegian,no,Gjensidig forsikringsselskap,GJENSIDIG;GFS,,EXTRA_SUFFIX
+8S9H,Norway,NO,,,Gjensidig forsikringsselskap,Norwegian,no,Gjensidig forsikringsselskap,GJENSIDIG;GFS;Gjensidig forening,,EXTRA_SUFFIX
 9HLU,Czechia,CZ,,,Společnost s ručením omezeným,Czech,cs,Společnost s ručením omezeným,spol. s r.o.;s.r.o.,,EXTRA_SUFFIX
 6CQN,Czechia,CZ,,,Akciová společnost,Czech,cs,Akciová společnost,a.s.,,EXTRA_SUFFIX
 SNWJ,Czechia,CZ,,,"Podílový, penzijní fond",Czech,cs,"Podílový, penzijní fond",otevřený podílový fond,,EXTRA_SUFFIX
@@ -87,7 +87,7 @@ ONF1,Austria,AT,,,Kommanditgesellschaft,German,de,,GmbH & Co KG;GmbH & Co. KG,,E
 T5UM,Cayman Islands,KY,,,exempted limited duration company,English,en,exempted limited duration company,有限公司,,EXTRA_SUFFIX
 V0TJ,Finland,FI,,,Asunto-osakeyhtiö,Finnish,fi,,Asunto Oy,,EXTRA_SUFFIX
 8888,Denmark,DK,,,Brugsforening,Danish,da,,BRUGSFORENING,,NEW
-A97B,Spain,ES,,,,Spanish,es,,MUTUA DE PREVISION SOCIAL;MUTUALIDAD DE PREVISION SOCIAL A PRIMA FIXA,,EXTRA_SUFFIX
+A97B,Spain,ES,,,,Spanish,es,,MUTUA DE PREVISION SOCIAL;MUTUALIDAD DE PREVISION SOCIAL A PRIMA FIXA;MUTUALIDAD DE PREVISION SOCIAL A PRIMA FIJA,,EXTRA_SUFFIX
 8888,France,FR,,,Entreprise unipersonnelle à responsabilité limitée,French,fr,,EURL,,NEW
 8888,United Kingdom of Great Britain and Northern Ireland,GB,,,Scottish Partnership,English,en,,S.P.,,NEW
 8888,Cayman Islands,KY,,,Incorporated,English,en,,Incorporated,,NEW
@@ -146,3 +146,10 @@ JMVF,Germany,DE,,,Investmentaktiengesellschaft,German,de,,geschlossene InvAG mit
 K021,Italy,IT,,,,Italian,it,,Rete di Imprese,,EXTRA_SUFFIX
 SQ1A,Luxembourg,LU,,,,French,fr,,Société Civile Particulière,,EXTRA_SUFFIX
 N295,United States of America,US,,,,English,en,,F.S.B.,,EXTRA_SUFFIX
+ZUHK,Belgium,BE,,,Stichting van openbaar nut,Dutch,nl,,Stichting,,EXTRA_SUFFIX
+5RDO,Spain,ES,,,,Spanish,es,,S.A.U.,,EXTRA_SUFFIX
+R6UT,Spain,ES,,,,Spanish,es,,S.L.(SOCIEDAD UNIPERSONAL),,EXTRA_SUFFIX
+TDD5,Spain,ES,,,,Spanish,es,,SOCIEDAD COMANDITARIA,,EXTRA_SUFFIX
+8888,Spain,ES,,,Fondo de Titulización de Activos,Spanish,es,,FTA,,NEW
+ECLT,United States of America,US,,,,English,en,,PC LLO,,EXTRA_SUFFIX
+VXDE,United States of America,US,,,,English,en,,An Alaska Limited Partnership,,EXTRA_SUFFIX
