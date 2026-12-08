@@ -30,9 +30,9 @@ repos:
       - id: pyright
   - repo: local
     hooks:
-      - id: run-tests-update-coverage
-        name: Run unit tests and update coverage badge
-        entry: uv run python scripts/update_coverage_badge.py
+      - id: run-tests-update-readme-badges
+        name: Run unit tests and update README badges
+        entry: uv run python scripts/update_readme_badges.py
         language: system
         pass_filenames: false
         files: ^(src/|tests/|scripts/|data/extra-elf-codes\.csv$|docs/disputed-test-cases\.csv$|pyproject\.toml$|uv\.lock$)

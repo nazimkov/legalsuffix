@@ -32,9 +32,10 @@ Install the pre-commit hook:
 uv run pre-commit install
 ```
 
-The hook runs the unit tests and refreshes the coverage badge before a commit
-that changes a Python file under `src/`. If the badge changes, stage `README.md`
-and retry the commit so the updated coverage is included.
+The hook runs the unit tests and refreshes the README coverage and test-case
+badges before a commit that changes a Python file under `src/`. If either badge
+changes, stage `README.md` and retry the commit so the updated metrics are
+included.
 
 ## Run tests
 
