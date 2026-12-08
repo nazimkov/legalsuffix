@@ -97,7 +97,7 @@ CAQ1,Austria,AT,,,Versicherungsverein auf Gegenseitigkeit,German,de,,V.a.G.,,EXT
 PIOI,Denmark,DK,,,,Danish,da,,FONDEN;ERF.,,EXTRA_SUFFIX
 F7JY,Denmark,DK,,,,Danish,da,,GENSIDIGT FORSIKRINGSSELSKAB;G/F,,EXTRA_SUFFIX
 8AXV,Italy,IT,,,,Italian,it,,SOCIETA' COOPERATIVA CONSORTILE IN LIQUIDAZIONE,,EXTRA_SUFFIX
-75WC,Italy,IT,,,,Italian,it,,ONLUS,,EXTRA_SUFFIX
+75WC,Italy,IT,,,,Italian,it,,ONLUS;Ente Filantropico,,EXTRA_SUFFIX
 PHMS,Italy,IT,,,,Italian,it,,SOCIETA COOPERATIVA SOCIALE,,EXTRA_SUFFIX
 LZZD,Italy,IT,,,,Italian,it,,"SOCIETA' CONSORTILE PER AZIONI, A SCOPO MUTUALISTICO-SOCIETA' AGRICOLA;SOCIETA' CONSORTILE PER AZIONI A SCOPO MUTUALISTICO-SOCIETA' AGRICOLA",,EXTRA_SUFFIX
 DLS4,Italy,IT,,,,Italian,it,,S.A.P.A.,,EXTRA_SUFFIX
@@ -135,3 +135,8 @@ CUIH,Spain,ES,,,,Spanish,es,,Mutua de Seguros,,EXTRA_SUFFIX
 PPMX,Finland,FI,,,Avoin yhtiö,Finnish,fi,,Ay,,EXTRA_SUFFIX
 2UAX,Sweden,SE,,,,Swedish,sv,,FÖRSAMLING,,EXTRA_SUFFIX
 C61P,Sweden,SE,,,,Swedish,sv,,utan personlig ansvarighet,,EXTRA_SUFFIX
+XYGP,Spain,ES,,,,Spanish,es,,FCR PYME,,EXTRA_SUFFIX
+ZMTL,Finland,FI,,,,Finnish,fi,,perik,,EXTRA_SUFFIX
+ARJF,Italy,IT,,,,Italian,it,,Ente del Terzo Settore,,EXTRA_SUFFIX
+OMX0,Poland,PL,,,,Polish,pl,,spółka z ograniczoną odpowiedzialnością spółka komandytowo-akcyjna,,EXTRA_SUFFIX
+M0Y0,Sweden,SE,,,,Swedish,sv,,FÖRS.FÖRENING,,EXTRA_SUFFIX
