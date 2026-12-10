@@ -67,6 +67,18 @@ def _find_suffix(
                 node = child
             else:
                 if node.records:
+                    # In Norwegian names, a separate "I" before "KS" can
+                    # belong to the name (for example "River Cruise I KS").
+                    # Prefer the already matched KS form over expanding it
+                    # into the unrelated IKS legal form.
+                    if (
+                        country_code == "NO"
+                        and word_index == 1
+                        and word.casefold() == "i"
+                        and simple_words[-1].casefold() == "ks"
+                        and best_records is not None
+                    ):
+                        break
                     best_start = cursor
                     best_records = node.records
                 previous_short = short
@@ -146,6 +158,8 @@ def _find_suffix(
                 continue
             # Starts and end_pos are already trimmed to candidate boundaries.
             candidate = name[start_pos:end_pos]
+            if not _has_balanced_parentheses(candidate):
+                continue
             normalized = suffix_key(candidate)
             records = suffixes.by_normalized_suffix.get(normalized)
             if records:
@@ -177,6 +191,8 @@ def _find_suffix(
             candidate = name[first_start:candidate_end]
             if candidate[-1].isspace():
                 candidate = candidate.rstrip()
+            if not _has_balanced_parentheses(candidate):
+                continue
             normalized = suffix_key(candidate)
             records = suffixes.by_normalized_suffix.get(normalized)
             if records:
@@ -203,7 +219,15 @@ def _find_suffix(
             candidate = name[start_pos:candidate_end]
             if candidate[-1].isspace():
                 candidate = candidate.rstrip()
+                candidate_end = start_pos + len(candidate)
+            if not _has_balanced_parentheses(candidate):
+                continue
             normalized = suffix_key(candidate)
+            # A single Latin letter is too ambiguous to identify a legal
+            # form inside a name (for example Swedish "I" in "Rätt i
+            # Samhället"). Keep allowing such forms at the start or end.
+            if len(normalized) == 1 and normalized.isascii() and normalized.isalpha():
+                continue
             records = suffixes.by_normalized_suffix.get(normalized)
             if records:
                 best = LegalSuffixMatch(
@@ -217,6 +241,19 @@ def _find_suffix(
                 break
 
     return best
+
+
+def _has_balanced_parentheses(value: str) -> bool:
+    """Return whether parentheses are properly paired inside a candidate."""
+    depth = 0
+    for character in value:
+        if character == "(":
+            depth += 1
+        elif character == ")":
+            depth -= 1
+            if depth < 0:
+                return False
+    return depth == 0
 
 
 def _is_wide_character(character: str) -> bool:
@@ -258,6 +295,25 @@ def match_legal_suffix(
     return _find_suffix(name, country_code, language_code)
 
 
+def _clean_name_after_match(name: str, match: LegalSuffixMatch) -> str:
+    """Remove a matched form while retaining spacing before a following separator."""
+    raw_prefix = name[: match.start_pos]
+    suffix_tail = name[match.end_pos :]
+    preserve_space_before_separator = (
+        bool(raw_prefix) and raw_prefix[-1].isspace() and bool(suffix_tail) and suffix_tail[0] in ";:-"
+    )
+
+    prefix = raw_prefix
+    if prefix.endswith("."):
+        prefix = prefix[:-1]
+    prefix = prefix.rstrip(" ,;:-")
+    if preserve_space_before_separator and prefix:
+        prefix += " "
+    if not suffix_tail.strip(" ,;:-."):
+        suffix_tail = ""
+    return (prefix + suffix_tail).strip()
+
+
 def strip_legal_suffix(
     name: str,
     country_code: CountryCodeFilter = None,
@@ -284,14 +340,7 @@ def strip_legal_suffix(
     match = _find_suffix(name, country_code, language_code)
     if match is None:
         return name
-    prefix = name[: match.start_pos]
-    if prefix.endswith("."):
-        prefix = prefix[:-1]
-    prefix = prefix.rstrip(" ,;:-")
-    suffix_tail = name[match.end_pos :]
-    if not suffix_tail.strip(" ,;:-."):
-        suffix_tail = ""
-    return (prefix + suffix_tail).strip()
+    return _clean_name_after_match(name, match)
 
 
 def parse_company_name(
@@ -322,15 +371,7 @@ def parse_company_name(
     match = _find_suffix(name, country_code, language_code)
     if match is None:
         return ParsedCompanyName(name=name, suffix=None)
-    prefix = name[: match.start_pos]
-    if prefix.endswith("."):
-        prefix = prefix[:-1]
-    prefix = prefix.rstrip(" ,;:-")
-    suffix_tail = name[match.end_pos :]
-    if not suffix_tail.strip(" ,;:-."):
-        suffix_tail = ""
-    clean_name = (prefix + suffix_tail).strip()
-    return ParsedCompanyName(name=clean_name, suffix=match)
+    return ParsedCompanyName(name=_clean_name_after_match(name, match), suffix=match)
 
 
 def normalize_legal_suffix(suffix: str) -> str:

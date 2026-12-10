@@ -9,7 +9,7 @@ ATQY,Luxembourg,LU,,,Société en nom collectif,French,fr,Société en nom colle
 E9BI,Sweden,SE,,,stiftelse,Swedish,sv,stiftelse,stiftelsen,,EXTRA_SUFFIX
 ECAK,China,CN,,,企业,Chinese,zh,qi ye,有限公司,,EXTRA_SUFFIX
 6NSC,China,CN,,,律师执业机构,Chinese,zh,lv shi zhi ye ji gou,律师事务所,,EXTRA_SUFFIX
-3C7U,Norway,NO,,,Stiftelse,Norwegian,no,Stiftelse,STI,,EXTRA_SUFFIX
+3C7U,Norway,NO,,,Stiftelse,Norwegian,no,Stiftelse,STI;STIFTELSEN,,EXTRA_SUFFIX
 8S9H,Norway,NO,,,Gjensidig forsikringsselskap,Norwegian,no,Gjensidig forsikringsselskap,GJENSIDIG;GFS;Gjensidig forening,,EXTRA_SUFFIX
 9HLU,Czechia,CZ,,,Společnost s ručením omezeným,Czech,cs,Společnost s ručením omezeným,spol. s r.o.;s.r.o.,,EXTRA_SUFFIX
 6CQN,Czechia,CZ,,,Akciová společnost,Czech,cs,Akciová společnost,a.s.,,EXTRA_SUFFIX
@@ -38,7 +38,7 @@ BEAY,Sweden,SE,,,,Swedish,sv,,Handelsbolaget,,EXTRA_SUFFIX
 CX05,Sweden,SE,,,,Swedish,sv,,Kommanditbolaget,,EXTRA_SUFFIX
 DM88,Austria,AT,,,,German,de,,EWIV,,EXTRA_SUFFIX
 AXSB,Austria,AT,,,,German,de,,Gesellschaft m.b.H.,,EXTRA_SUFFIX
-2YZO,Germany,DE,,,,German,de,,PartGmbB;Partnerschaft mbB;Partnerschaft mit beschränkter Berufshaftung,,EXTRA_SUFFIX
+2YZO,Germany,DE,,,,German,de,,PartGmbB;Partnerschaft mbB;Partnerschaft mit beschränkter Berufshaftung;Partnerschaftsgesellschaft mbB,,EXTRA_SUFFIX
 7J3S,Germany,DE,,,,German,de,,w. V.,,EXTRA_SUFFIX
 A97B,Spain,ES,,,Mutualitat de Previsió Social,Catalan,ca,,,,NEW
 8CM0,Germany,DE,,,Partnerschaftsgesellschaft,German,de,,Partnerschaft,,EXTRA_SUFFIX
@@ -110,10 +110,10 @@ KWI4,France,FR,,,SCP de masseurs-kinésithérapeutes,French,fr,,SCP,,EXTRA_SUFFI
 L2NN,Canada,CA,,,Joint Ventures,English,en,,Joint Venture,,EXTRA_SUFFIX
 B5TO,Italy,IT,,,,Italian,it,,SOCIETA' A RESPONSABILITA' LIMITATA IN LIQUIDAZIONE;S.R.L. IN LIQUIDAZIONE,,EXTRA_SUFFIX
 EUT4,Luxembourg,LU,,,Société à responsabilité limitée simplifiée,French,fr,,Sàrl-S,,EXTRA_SUFFIX
-ZZOG,Italy,IT,,,,Italian,it,,STUDIO COMM.LE ASSOCIATO;S.A.S. SOCIETA' TRA AVVOCATI,,EXTRA_SUFFIX
+ZZOG,Italy,IT,,,,Italian,it,,STUDIO COMM.LE ASSOCIATO;S.A.S. SOCIETA' TRA AVVOCATI;S.T.A. - S.T.P.,,EXTRA_SUFFIX
 R85P,Belgium,BE,,,,German,de,,NV/SA,,EXTRA_SUFFIX
 40DB,Germany,DE,,,,German,de,,UG (haftungsbeschränkt) & Co. OHG,,EXTRA_SUFFIX
-SS0L,Spain,ES,,,,Spanish,es,,SOCIEDAD COOPERATIVA ANDALUZA DE CREDITO,,EXTRA_SUFFIX
+SS0L,Spain,ES,,,,Spanish,es,,SOCIEDAD COOPERATIVA ANDALUZA DE CREDITO;S. COOP DE CREDIT V,,EXTRA_SUFFIX
 B3RX,Canada,CA,,,,English,en,,LTEE/LTD.,,EXTRA_SUFFIX
 SKGX,Finland,FI,,,,Swedish,sv,,Delägarlag,,EXTRA_SUFFIX
 U8KA,Luxembourg,LU,,,Special Limited Partnership,English,en,,SLP,,NEW
@@ -128,7 +128,7 @@ BCSV,Austria,AT,,,,German,de,,FlexCo,,EXTRA_SUFFIX
 SGST,Germany,DE,,,,German,de,,gSE,,EXTRA_SUFFIX
 T0YJ,Germany,DE,,,,German,de,,GmbH & Co. Kommanditgesellschaft auf Aktien,,EXTRA_SUFFIX
 8888,Denmark,DK,,,Andelsboligforeningen,Danish,da,,,,NEW
-CAQ1,Austria,AT,,,,German,de,,VVaG,,EXTRA_SUFFIX
+CAQ1,Austria,AT,,,,German,de,,VVaG;Versicherung auf Gegenseitigkeit,,EXTRA_SUFFIX
 BC38,Australia,AU,,,,English,en,,Incorporated,,EXTRA_SUFFIX
 SQKS,Germany,DE,,,,German,de,,Verein mit Körperschaftsrechten,,EXTRA_SUFFIX
 CUIH,Spain,ES,,,,Spanish,es,,Mutua de Seguros,,EXTRA_SUFFIX
@@ -148,7 +148,7 @@ SQ1A,Luxembourg,LU,,,,French,fr,,Société Civile Particulière,,EXTRA_SUFFIX
 N295,United States of America,US,,,,English,en,,F.S.B.,,EXTRA_SUFFIX
 ZUHK,Belgium,BE,,,Stichting van openbaar nut,Dutch,nl,,Stichting,,EXTRA_SUFFIX
 5RDO,Spain,ES,,,,Spanish,es,,S.A.U.,,EXTRA_SUFFIX
-R6UT,Spain,ES,,,,Spanish,es,,S.L.(SOCIEDAD UNIPERSONAL),,EXTRA_SUFFIX
+R6UT,Spain,ES,,,,Spanish,es,,S.L.(SOCIEDAD UNIPERSONAL);S.L. UNIPERSONAL;S.L.UNIPERSONAL,,EXTRA_SUFFIX
 TDD5,Spain,ES,,,,Spanish,es,,SOCIEDAD COMANDITARIA,,EXTRA_SUFFIX
 8888,Spain,ES,,,Fondo de Titulización de Activos,Spanish,es,,FTA,,NEW
 ECLT,United States of America,US,,,,English,en,,PC LLO,,EXTRA_SUFFIX
@@ -177,3 +177,15 @@ O7XB,Poland,PL,,,,Polish,pl,,Sp.z o.o.,,EXTRA_SUFFIX
 8888,Cayman Islands,KY,,,S.P.,English,en,,,,NEW
 8888,Cayman Islands,KY,,,SP,English,en,,,,NEW
 AIR5,Luxembourg,LU,,,,French,fr,,FCP-FIAR,,EXTRA_SUFFIX
+XPX6,France,FR,,,SA coopérative de production (SCOP) à conseil d'administration,French,fr,,SCOP,,EXTRA_SUFFIX
+A0W7,Netherlands,NL,,,,Dutch,nl,,Gemeente,,EXTRA_SUFFIX
+QB2W,Canada,CA,Quebec,CA-QC,Coopérative,French,fr,Coopérative,Coop de télécommunication,,EXTRA_SUFFIX
+FR3V,Germany,DE,,,,German,de,,GdbR,,EXTRA_SUFFIX
+97PB,Finland,FI,,,,Finnish,fi,,Sairauskassa,,EXTRA_SUFFIX
+VV0W,United Kingdom,GB,,,,English,en,,ICVC,,EXTRA_SUFFIX
+VA1V,Italy,IT,,,,Italian,it,,SOCIETA' DI MUTUO SOCCORSO IN SIGLA SMA - ENTE DEL TERZO SETTORE IN ACRONIMO E.T.S.,,EXTRA_SUFFIX
+UE3G,Cayman Islands,KY,,,,English,en,,Corp,,EXTRA_SUFFIX
+JDX6,Cayman Islands,KY,,,,English,en,,Ltd. SEZC,,EXTRA_SUFFIX
+8888,Luxembourg,LU,,,SCSp SICAV-RAIF,French,fr,,"SCSp, SICAV-RAIF",,NEW
+O1QI,Sweden,SE,,,,Swedish,sv,,Försäkringsbolag,,EXTRA_SUFFIX
+PB3V,Norway,NO,,,,Norwegian,no,,Tvangsavviklingsbo;AS Tvangsavviklingsbo,,EXTRA_SUFFIX
