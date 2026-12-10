@@ -130,6 +130,7 @@ def _find_suffix(
             or previous in ",;:-"
             or previous == "."
             or previous == ")"
+            or (current == "(" and previous.isalnum())
             or (not previous.isascii() and _is_wide_character(previous) and _is_wide_character(current))
         ):
             starts.append(index)

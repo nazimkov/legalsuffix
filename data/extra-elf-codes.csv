@@ -87,7 +87,7 @@ ONF1,Austria,AT,,,Kommanditgesellschaft,German,de,,GmbH & Co KG;GmbH & Co. KG,,E
 T5UM,Cayman Islands,KY,,,exempted limited duration company,English,en,exempted limited duration company,有限公司,,EXTRA_SUFFIX
 V0TJ,Finland,FI,,,Asunto-osakeyhtiö,Finnish,fi,,Asunto Oy,,EXTRA_SUFFIX
 8888,Denmark,DK,,,Brugsforening,Danish,da,,BRUGSFORENING,,NEW
-A97B,Spain,ES,,,,Spanish,es,,MUTUA DE PREVISION SOCIAL;MUTUALIDAD DE PREVISION SOCIAL A PRIMA FIXA;MUTUALIDAD DE PREVISION SOCIAL A PRIMA FIJA,,EXTRA_SUFFIX
+A97B,Spain,ES,,,,Spanish,es,,MUTUA DE PREVISION SOCIAL;MUTUALIDAD DE PREVISION SOCIAL A PRIMA FIXA;MUTUALIDAD DE PREVISION SOCIAL A PRIMA FIJA;MPS. A PRIMA FIXA,,EXTRA_SUFFIX
 8888,France,FR,,,Entreprise unipersonnelle à responsabilité limitée,French,fr,,EURL,,NEW
 8888,United Kingdom of Great Britain and Northern Ireland,GB,,,Scottish Partnership,English,en,,S.P.,,NEW
 8888,Cayman Islands,KY,,,Incorporated,English,en,,Incorporated,,NEW
@@ -119,7 +119,7 @@ SKGX,Finland,FI,,,,Swedish,sv,,Delägarlag,,EXTRA_SUFFIX
 U8KA,Luxembourg,LU,,,Special Limited Partnership,English,en,,SLP,,NEW
 KM66,Poland,PL,,,,Polish,pl,,Państwowy Instytut Badawczy,,EXTRA_SUFFIX
 STX7,United Kingdom of Great Britain and Northern Ireland,GB,Scotland,GB-SCT,Scottish Charitable Incorporated Organisation,English,en,,SCIO,,EXTRA_SUFFIX
-5GGB,Luxembourg,LU,,,,French,fr,,"S.A., S.P.F.;S.A. S.P.F.",,EXTRA_SUFFIX
+5GGB,Luxembourg,LU,,,,French,fr,,"S.A., S.P.F.;S.A. S.P.F.;S.A.-SPF",,EXTRA_SUFFIX
 BJ65,Norway,NO,,,,Norwegian,no,,PK,,EXTRA_SUFFIX
 E9OX,Austria,AT,,,,German,de,,Fonds,,EXTRA_SUFFIX
 1TON,Italy,IT,,,,Italian,it,,Associazione Riconosciuta,,EXTRA_SUFFIX
@@ -153,3 +153,27 @@ TDD5,Spain,ES,,,,Spanish,es,,SOCIEDAD COMANDITARIA,,EXTRA_SUFFIX
 8888,Spain,ES,,,Fondo de Titulización de Activos,Spanish,es,,FTA,,NEW
 ECLT,United States of America,US,,,,English,en,,PC LLO,,EXTRA_SUFFIX
 VXDE,United States of America,US,,,,English,en,,An Alaska Limited Partnership,,EXTRA_SUFFIX
+CGSO,Italy,IT,,,Società in Accomandita Semplice,Italian,it,Società in Accomandita Semplice,SAS,SAS,EXTRA_SUFFIX
+ZRPO,Denmark,DK,,,Aktieselskab,Danish,da,Aktieselskab,Aktieselskabet,,EXTRA_SUFFIX
+R0B6,France,FR,,,,French,fr,,GIE,GIE,EXTRA_SUFFIX
+LT9U,Poland,PL,,,,Polish,pl,,Międzyzakładowy Związek Zawodowy,Międzyzakładowy Związek Zawodowy,EXTRA_SUFFIX
+TXVC,Australia,AU,,,,English,en,,P/L,,EXTRA_SUFFIX
+JMVF,Germany,DE,,,,German,de,,Investmentaktiengesellschaft mit Teilgesellschaftsvermögen,Investmentaktiengesellschaft mit Teilgesellschaftsvermögen,EXTRA_SUFFIX
+40R4,Denmark,DK,,,,Danish,da,,Ikke-erhvervsdrivende forening,,EXTRA_SUFFIX
+599X,Denmark,DK,,,,Danish,da,,FERIEFOND,,EXTRA_SUFFIX
+D4PU,Denmark,DK,,,,Danish,da,,Foreningen,,EXTRA_SUFFIX
+5WI2,Finland,FI,,,,Finnish,fi,,Yhteiseläkesäätiö,,EXTRA_SUFFIX
+BL52,Italy,IT,,,,Italian,it,,SOCIETA' CONSORTILE A R.L.,,EXTRA_SUFFIX
+K575,Cayman Islands,KY,,,,English,en,,FOUNDATION,,EXTRA_SUFFIX
+81G5,Luxembourg,LU,,,,French,fr,,S.C.A. SICAV-FIAR,,EXTRA_SUFFIX
+8TOF,Poland,PL,,,,Polish,pl,,SPÓŁDZIELCZY,,EXTRA_SUFFIX
+O7XB,Poland,PL,,,,Polish,pl,,Sp.z o.o.,,EXTRA_SUFFIX
+7BQ5,United States of America,US,,,,English,en,,NON-STOCK COOPERATIVE,,EXTRA_SUFFIX
+8888,Denmark,DK,,,Investeringsforeningen,Danish,da,Investeringsforeningen,,,NEW
+8888,Spain,ES,,,F.C.R.E.,Spanish,es,,,,NEW
+8888,Spain,ES,,,FCRE,Spanish,es,,,,NEW
+8888,Finland,FI,,,Seurakunta,Finnish,fi,,,,NEW
+8888,Cayman Islands,KY,,,Plc,English,en,,,,NEW
+8888,Cayman Islands,KY,,,S.P.,English,en,,,,NEW
+8888,Cayman Islands,KY,,,SP,English,en,,,,NEW
+AIR5,Luxembourg,LU,,,,French,fr,,FCP-FIAR,,EXTRA_SUFFIX
